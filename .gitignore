@@ -1,0 +1,10 @@
+target/
+node_modules/
+playwright-report/
+test-results/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+bin/
